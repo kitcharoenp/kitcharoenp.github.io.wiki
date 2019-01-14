@@ -19,5 +19,7 @@ You simply have to create a file named ssh in the boot partition (the file does 
 ```
 touch ssh
 ```
+### [Ethernet with Static IP Address](https://learn.sparkfun.com/tutorials/headless-raspberry-pi-setup/ethernet-with-static-ip-address)
+
 
 ## [Make a web frame with Raspberry Pi in 30 minutes](https://www.balena.io/blog/make-a-web-frame-with-raspberry-pi-in-30-minutes/)
