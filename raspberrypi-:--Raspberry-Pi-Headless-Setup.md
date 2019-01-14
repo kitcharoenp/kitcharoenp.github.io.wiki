@@ -1,7 +1,8 @@
 ### [How to do a Raspberry Pi headless setup](https://howtoraspberrypi.com/how-to-raspberry-pi-headless-setup/) 
 
-### fix ubuntu sd card read only
+### Fix ubuntu sd card read only
 
+### Enable SSH connection
 
 ### init network & ssh
 
