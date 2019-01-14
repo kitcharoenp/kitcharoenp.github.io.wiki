@@ -23,3 +23,5 @@ touch ssh
 
 
 ## [Make a web frame with Raspberry Pi in 30 minutes](https://www.balena.io/blog/make-a-web-frame-with-raspberry-pi-in-30-minutes/)
+
+###[Raspberry Pi 2 IoT: Thingspeak & DHT22 Sensor](https://www.hackster.io/adamgarbo/raspberry-pi-2-iot-thingspeak-dht22-sensor-b208f4)
